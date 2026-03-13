@@ -1,0 +1,4 @@
+pyautogui>=0.9.54
+pyperclip>=1.8.2
+pytest>=8.0
+pytest-mock>=3.12
